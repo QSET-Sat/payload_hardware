@@ -1825,16 +1825,16 @@
 		(uuid "cc4caaf6-064d-4bbe-9271-f8a583b334f0")
 	)
 	(junction
-		(at 165.1 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7c29bfc-c7e7-4f82-8545-61ed3bb0946a")
-	)
-	(junction
 		(at 118.11 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7e42201-833a-4e77-a924-b8151bea046f")
+	)
+	(junction
+		(at 175.26 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd101b5e-3993-44df-8bb1-1fde28292858")
 	)
 	(junction
 		(at 185.42 78.74)
@@ -1916,16 +1916,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 73.66) (xy 177.8 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b76f23a-fe45-4276-919a-fb1c08886a1d")
-	)
-	(wire
-		(pts
 			(xy 118.11 91.44) (xy 121.92 91.44)
 		)
 		(stroke
@@ -1986,7 +1976,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 73.66) (xy 165.1 73.66)
+			(xy 160.02 73.66) (xy 175.26 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2013,6 +2003,16 @@
 			(type default)
 		)
 		(uuid "2c855281-46a6-4b38-89d5-9923d2c6a3c9")
+	)
+	(wire
+		(pts
+			(xy 175.26 73.66) (xy 177.8 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33cfb836-89c4-4b7d-b6df-629147cca739")
 	)
 	(wire
 		(pts
@@ -2086,6 +2086,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 78.74) (xy 165.1 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4a3780-b084-426e-946c-6572afd088ce")
+	)
+	(wire
+		(pts
 			(xy 171.45 83.82) (xy 175.26 83.82)
 		)
 		(stroke
@@ -2106,7 +2116,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 73.66) (xy 165.1 86.36)
+			(xy 175.26 73.66) (xy 175.26 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2163,6 +2173,16 @@
 			(type default)
 		)
 		(uuid "88de2d9c-a87f-4ed3-8540-f1eea854f93c")
+	)
+	(wire
+		(pts
+			(xy 175.26 78.74) (xy 165.1 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1f7447-cf45-4114-9b91-cf9377400b7d")
 	)
 	(wire
 		(pts
@@ -2263,16 +2283,6 @@
 			(type default)
 		)
 		(uuid "ab779250-6a1f-4d53-b15e-a72121e92a9e")
-	)
-	(wire
-		(pts
-			(xy 165.1 73.66) (xy 167.64 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acf89651-2952-476d-b0e5-4d89d2a4607c")
 	)
 	(wire
 		(pts
