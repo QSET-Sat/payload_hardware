@@ -2854,6 +2854,12 @@
 		(uuid "8e11a3db-f5df-4542-8dff-2de84d3a4efc")
 	)
 	(junction
+		(at 339.09 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7d4aad5-5044-476a-bd49-41da989dddd5")
+	)
+	(junction
 		(at 379.73 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2864,6 +2870,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c24fe2a7-2b33-4643-b94d-c741a6d9924b")
+	)
+	(junction
+		(at 379.73 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca3f82c8-7bb9-4f41-8a02-64e9064d5885")
 	)
 	(junction
 		(at 367.03 20.32)
@@ -3029,6 +3041,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 120.65) (xy 281.94 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c9d4a7-e704-4bfd-8bce-cfaf8aee05d6")
+	)
+	(wire
+		(pts
 			(xy 162.56 93.98) (xy 162.56 82.55)
 		)
 		(stroke
@@ -3066,6 +3088,16 @@
 			(type default)
 		)
 		(uuid "396d3d9b-51f3-4505-81c2-ac66326d2293")
+	)
+	(wire
+		(pts
+			(xy 367.03 105.41) (xy 379.73 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dc12fcd-4f66-4017-b583-2e82b7cea5a5")
 	)
 	(wire
 		(pts
@@ -3139,6 +3171,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 123.19) (xy 281.94 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52bf0234-7a0d-492f-bf0f-2e774ef8b012")
+	)
+	(wire
+		(pts
 			(xy 351.79 64.77) (xy 351.79 66.04)
 		)
 		(stroke
@@ -3146,16 +3188,6 @@
 			(type default)
 		)
 		(uuid "574962a2-5d8f-4571-ac98-6973f6b2063a")
-	)
-	(wire
-		(pts
-			(xy 269.24 113.03) (xy 279.4 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58db5099-4031-4f4b-9d10-39ad3b202b35")
 	)
 	(wire
 		(pts
@@ -3189,7 +3221,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 72.39) (xy 339.09 82.55)
+			(xy 339.09 72.39) (xy 339.09 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3289,6 +3321,26 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 73.66) (xy 339.09 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81bc55be-b218-4b4a-bd87-71f326a56ace")
+	)
+	(wire
+		(pts
+			(xy 379.73 105.41) (xy 379.73 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f606496-e83e-40cc-a6a0-fd673ca61bb3")
+	)
+	(wire
+		(pts
 			(xy 147.32 101.6) (xy 147.32 106.68)
 		)
 		(stroke
@@ -3339,13 +3391,13 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 115.57) (xy 279.4 115.57)
+			(xy 339.09 73.66) (xy 339.09 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aab9d496-451d-4ef1-b1fd-53acfb6190cb")
+		(uuid "aa64cc1c-9124-4e80-9bbc-bb5411da2956")
 	)
 	(wire
 		(pts
@@ -3419,6 +3471,16 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 67.31) (xy 326.39 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8bedfc6-ee6d-427d-b4e5-0ce18b5d48dd")
+	)
+	(wire
+		(pts
 			(xy 246.38 71.12) (xy 246.38 85.09)
 		)
 		(stroke
@@ -3426,6 +3488,16 @@
 			(type default)
 		)
 		(uuid "cae0008a-9ac4-4ab0-8746-48bf582017dd")
+	)
+	(wire
+		(pts
+			(xy 367.03 99.06) (xy 367.03 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe9d106-9a4d-4c0b-817c-a3d0fdd2d526")
 	)
 	(wire
 		(pts
@@ -3496,6 +3568,16 @@
 			(type default)
 		)
 		(uuid "db5322cb-e88a-47fb-a3d6-30d4e34e58a6")
+	)
+	(wire
+		(pts
+			(xy 379.73 110.49) (xy 379.73 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e676cf67-ef66-41e2-877e-35f4c06e3075")
 	)
 	(wire
 		(pts
@@ -3607,16 +3689,6 @@
 		)
 		(uuid "68d6e8f5-528c-4606-9b24-e34ad495940d")
 	)
-	(label "CAN1RX"
-		(at 273.05 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74eae433-4d63-4c62-8e50-6b5b1201d640")
-	)
 	(label "BLUE"
 		(at 222.25 125.73 0)
 		(effects
@@ -3677,6 +3749,16 @@
 		)
 		(uuid "ac76578c-8270-42a1-8b86-0c6b7a1c258b")
 	)
+	(label "CANRX1"
+		(at 274.32 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf363688-ab96-4918-9a88-fa2b9d31a512")
+	)
 	(label "GREEN"
 		(at 222.25 128.27 0)
 		(effects
@@ -3687,15 +3769,15 @@
 		)
 		(uuid "d7839f77-c715-4fea-8c2b-caac5b42a2de")
 	)
-	(label "CAN1TX"
-		(at 273.05 115.57 0)
+	(label "CANTX1"
+		(at 274.32 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "e9f1dfca-6038-4558-9f69-4aa3daa90318")
+		(uuid "de9bc37a-702c-4634-a06a-e2959609c753")
 	)
 	(hierarchical_label "CAN2H"
 		(shape input)
@@ -5321,7 +5403,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 339.09 82.55 0)
+		(at 339.09 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5332,7 +5414,7 @@
 		(fields_autoplaced yes)
 		(uuid "941fa65b-f331-4b48-9d63-3b56d4e9a288")
 		(property "Reference" "#PWR04"
-			(at 339.09 88.9 0)
+			(at 339.09 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5425,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 339.09 87.63 0)
+			(at 339.09 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5353,7 +5435,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 339.09 82.55 0)
+			(at 339.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 339.09 82.55 0)
+			(at 339.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5375,7 +5457,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 339.09 82.55 0)
+			(at 339.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5645,7 +5727,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 379.73 104.14 0)
+		(at 379.73 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5656,7 +5738,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8e850b1-80a5-47da-9f67-6b79e080d9e7")
 		(property "Reference" "#PWR05"
-			(at 379.73 110.49 0)
+			(at 379.73 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5667,7 +5749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 379.73 109.22 0)
+			(at 379.73 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5677,7 +5759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 104.14 0)
+			(at 379.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 104.14 0)
+			(at 379.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5699,7 +5781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 379.73 104.14 0)
+			(at 379.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
