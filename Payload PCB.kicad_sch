@@ -27,6 +27,17 @@
 		)
 		(uuid "59839409-bcd3-4d10-bcf2-5f36c6becd01")
 	)
+	(hierarchical_label "VBAT_OUT"
+		(shape input)
+		(at 224.79 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b53d6bdf-eb7b-44a7-819a-d4370ec821c3")
+	)
 	(hierarchical_label "T1_SCL"
 		(shape input)
 		(at 144.78 118.11 180)
